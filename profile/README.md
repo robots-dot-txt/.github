@@ -5,7 +5,7 @@
   <img src="https://raw.githubusercontent.com/robots-dot-txt/robots.txt/main/assets/logo.svg" alt="robots-dot-txt logo" width="88" height="88">
 </picture>
 
-## robots-dot-txt
+## robots.txt
 
 **Check, test and generate robots.txt files**
 
