@@ -29,7 +29,7 @@ The open database of AI crawlers & bots: who runs each one, its official IP rang
 **[llms-dot-txt](https://github.com/llms-dot-txt/llms-txt)**<br>
 Generate, validate and parse llms.txt files: tell the AI bots you allow what to read.
 
-**[user.agents.txt](https://github.com/user-agents-txt/user.agents.txt)**<br>
+**[user-agents.txt](https://github.com/user-agents-txt/user-agents.txt)**<br>
 Plain-text lists of bot user-agents by purpose: AI bots, search engines, SEO tools, monitoring and more.
 
 ### 🚀 Use it in one minute
